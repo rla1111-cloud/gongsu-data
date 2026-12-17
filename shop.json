@@ -1,0 +1,140 @@
+{
+  "v": 1,
+  "updated": "2026-12-17",
+  "notice": "이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+  "tabs": [
+    {
+      "id": "winter",
+      "title": "❄️ 겨울템",
+      "items": [
+        {
+          "icon": "🔥",
+          "name": "핫팩",
+          "url": "https://link.coupang.com/a/jxWG4QISxU"
+        },
+        {
+          "icon": "🧤",
+          "name": "방한장갑",
+          "url": "https://link.coupang.com/a/jxWH9d1klg"
+        },
+        {
+          "icon": "🧣",
+          "name": "넥워머·바라클라바",
+          "url": "https://link.coupang.com/a/jxWIlP9F80"
+        },
+        {
+          "icon": "🥾",
+          "name": "방한 안전화",
+          "url": "https://link.coupang.com/a/jxWJh1YZgG"
+        },
+        {
+          "icon": "👖",
+          "name": "기모 내복",
+          "url": "https://link.coupang.com/a/jxWJspnJEO"
+        },
+        {
+          "icon": "🎧",
+          "name": "방한 귀마개",
+          "url": "https://link.coupang.com/a/jxWJC1U7qu"
+        },
+        {
+          "icon": "🦺",
+          "name": "방한 조끼",
+          "url": "https://link.coupang.com/a/jxWKddffYO"
+        },
+        {
+          "icon": "🧦",
+          "name": "발열 양말",
+          "url": "https://link.coupang.com/a/jxWKpJ1Uxo"
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "🧰 공구",
+      "items": [
+        {
+          "icon": "🔨",
+          "name": "장도리 망치",
+          "url": "https://link.coupang.com/a/jxWPZakICG"
+        },
+        {
+          "icon": "📏",
+          "name": "줄자",
+          "url": "https://link.coupang.com/a/jxWQbN9Hxc"
+        },
+        {
+          "icon": "🔧",
+          "name": "몽키스패너",
+          "url": "https://link.coupang.com/a/jxWQotthFk"
+        },
+        {
+          "icon": "🔪",
+          "name": "대형 커터칼",
+          "url": "https://link.coupang.com/a/jxWQBZUH0e"
+        },
+        {
+          "icon": "🧰",
+          "name": "공구집·벨트",
+          "url": "https://link.coupang.com/a/jxWQOgl5s4"
+        },
+        {
+          "icon": "🔦",
+          "name": "충전식 헤드랜턴",
+          "url": "https://link.coupang.com/a/jxWRQcThBI"
+        },
+        {
+          "icon": "📐",
+          "name": "수평계",
+          "url": "https://link.coupang.com/a/jxWR2RMpQy"
+        }
+      ]
+    },
+    {
+      "id": "tips",
+      "title": "🍯 꿀템",
+      "items": [
+        {
+          "icon": "🧤",
+          "name": "코팅장갑 대용량",
+          "url": "https://link.coupang.com/a/jxWSfWN2my"
+        },
+        {
+          "icon": "🦵",
+          "name": "작업용 무릎보호대",
+          "url": "https://link.coupang.com/a/jxWSsr63m8"
+        },
+        {
+          "icon": "🎗️",
+          "name": "각반",
+          "url": "https://link.coupang.com/a/jxWSGdERu8"
+        },
+        {
+          "icon": "🧴",
+          "name": "손 갈라짐 크림",
+          "url": "https://link.coupang.com/a/jxWTJHIZnU"
+        },
+        {
+          "icon": "🩹",
+          "name": "근육통 파스",
+          "url": "https://link.coupang.com/a/jxWTWy7REO"
+        },
+        {
+          "icon": "🥤",
+          "name": "대용량 보온병",
+          "url": "https://link.coupang.com/a/jxWT9dNDXw"
+        },
+        {
+          "icon": "👟",
+          "name": "기능성 깔창",
+          "url": "https://link.coupang.com/a/jxWUl2n5TE"
+        },
+        {
+          "icon": "😷",
+          "name": "방진마스크",
+          "url": "https://link.coupang.com/a/jxWUyI8XAW"
+        }
+      ]
+    }
+  ]
+}
