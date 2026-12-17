@@ -341,5 +341,9 @@
         "url": "https://link.coupang.com/a/jxWKpJ1Uxo"
       }
     ]
+  },
+  "mainBtn": {
+    "icon": "❄️",
+    "text": "겨울 현장템 보러가기"
   }
 }
